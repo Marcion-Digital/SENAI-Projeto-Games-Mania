@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Games Mania</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css"
+    integrity="sha512-t7Few9xlddEmgd3oKZQahkNI4dS6l80+eGEzFQiqtyVYdvcSG2D3Iub77R20BdotfRPA9caaRkg1tyaJiPmO0g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+  <div class="d-flex flex-column wrapper">
+
+    <header class="container-fluid">
+      <nav class="navbar navbar-expand-lg navbar-dark bg-danger border-bottom shadow-sm mb-3">
+        <div class="container">
+          <a class="navbar-brand" href="index.html"><img src="img/logo-principal.jpg">
+          </a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 flex-grow-1">
+              <li class="nav-item">
+                <a class="nav-link" aria-current="page" href="index.html">Principal</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Sobre nós</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Produtos
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Jogos</a></li>
+                  <li><a class="dropdown-item" href="#">PC Gamer</a></li>
+                  <li><a class="dropdown-item" href="#">Laptop Gamer</a></li>
+                  <li><a class="dropdown-item" href="#">Consoles</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="#">Promoções</a></li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Serviços</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">Contato</a>
+              </li>
+            </ul>
+
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="O que deseja buscar?" aria-label="Search" />
+              <button class="btn btn-outline-success btn-buscar" type="submit">Buscar</button>
+            </form>
+
+            <div class="d-flex align-self-end">
+
+              <ul class="navbar-nav">
+                <li class="nav-item">
+                  <a href="#" class="nav-link text-white">Quero Me Cadastrar</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="login.html">Login</a>
+                </li>
+                <li class="nav-item">
+                  <span class="badge rounded-pill bg-light text-danger position-absolute ms-4 mt-0"
+                    title="5 produto(s) no carrinho"><small>5</small></span>
+                  <a href="#" class="nav-link text-white">
+                    <i class="bi-cart" style="font-size:24px;line-height:24px;"></i>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section id="section-banners" class="container-fluid">
+      <div id="carouselExample" class="carousel slide">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/banners/banner-principal.jpg" class="d-block w-100"
+              alt="Imagem: Capa com ratinho fofo usando óculos virtual 3D.">
+          </div>
+          <div class="carousel-item">
+            <img src="img/banners/banner1.PNG" class="d-block w-100" alt="Imagem: Venha comprar na nossa loja.">
+          </div>
+          <div class="carousel-item">
+            <img src="img/banners/banner2.PNG" class="d-block w-100" alt="Imagem: Produtos em promoção.">
+          </div>
+          <div class="carousel-item">
+            <img src="img/banners/banner3.PNG" class="d-block w-100" alt="Imagem: Novidades.">
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+      <hr class="mt-3">
+    </section>
+
+    <main class="container flex-fill">
+      <section id="section-vendidos" class="container">
+        <h2>Galeria de Produtos</h2>
+        <div class="row g-3">
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-fortnite.webp" class="card-img-top" alt="Imagem: Jogo de aventura.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Fortnite</h5>
+                <p class="card-text truncar-3l">
+                  Lançado em 2017, Fortnite é um game battle royale, ou seja, o objetivo é você ser o único player ou
+                  squad sobrevivente do mapa – para os fãs de filmes, é estilo é tipo a saga Jogos Vorazes. É possível
+                  jogar solo, em dupla ou em quarteto, além de também a ver um modo sobrevivência contra zumbis.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-league-of-legends.webp" class="card-img-top"
+                  alt="Imagem: Jogo League of Legends.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Jogo 01</h5>
+                <p class="card-text truncar-3l">
+                  Popularmente conhecido como LoL, League of Legends é um game da primeira década dos anos 2000 (2009) e
+                  que popularizou o estilo MOBA. No jogo, duas equipes de cinco pessoa duelam entre si para ver quem
+                  destrói uma estrutura da base inimiga primeiro.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-minecrafit.webp" class="card-img-top" alt="Imagem: Jogo Minecraft.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Minecraft</h5>
+                <p class="card-text truncar-3l">
+                  Um dos games mais jogados e mais conhecidos do mundo, Minecraft é um sandbox de sobrevivência. Com
+                  visual em blocos e pixelado, os players podem se divertir de diversas maneiras nele, desde recolhendo
+                  matéria-prima para sobreviver no mundo até “apenas” criando o cenário com recursos ilimitados.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-crossfire.webp" class="card-img-top" alt="Imagem: Jogo Crossfire.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Crossfire</h5>
+                <p class="card-text truncar-3l">
+                  Caso você nunca tenha ouvido falar do jogo, não se surpreenda. O jogo tem enorme popularidade por
+                  conta do sucesso no oriente. Mas, claro, também é relativamente conhecido no ocidente.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-roblox.webp" class="card-img-top" alt="Imagem: Jogo Roblox.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Roblox</h5>
+                <p class="card-text truncar-3l">
+                  Originalmente de 2006 e com nome de DynaBlocks, Roblox é um título onde os jogadores podem criar…
+                  outros games. Lançado com princípio educacional, o jogo cresceu tanto que os desenvolvedores
+                  abandonaram essa ideia e abriram para qualquer criação de game.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-pubg.webp" class="card-img-top" alt="Imagem: Jogo PUBG.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">PUBG</h5>
+                <p class="card-text truncar-3l">
+                  Pioneiro dos jogos battle royale, Playerunknown’s Battlegrounds nasceu em 2016. Assim como Fortnite, o
+                  objetivo do jogo é ser o último personagem ou time sobrevivente do mapa.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-lost-ark.webp" class="card-img-top" alt="Imagem: Jogo Lost Ark.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Lost Ark</h5>
+                <p class="card-text truncar-3l">
+                  A famosa franquia da Valve não poderia ficar de fora dessa lista. De 2021, Counter-Strike: Global
+                  Offensive é um jogo de FPS em que dois times duelam, os terroristas contra os policiais.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-counter-strike.webp" class="card-img-top" alt="Imagem: Jogo Counter Strike.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Counter Strike</h5>
+                <p class="card-text truncar-3l">
+                  A famosa franquia da Valve não poderia ficar de fora dessa lista. De 2021, Counter-Strike: Global
+                  Offensive é um jogo de FPS em que dois times duelam, os terroristas contra os policiais.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-dota-2.webp" class="card-img-top" alt="Imagem: Jogo Dota 2.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Dota 2</h5>
+                <p class="card-text truncar-3l">
+                  Você sabia que o nome desse popular jogo de 2013 é Defense of the Ancients 2? Um dos MOBAs mais
+                  famosos do mundo, Dota 2 também é desenvolvido pela Valve e tem uma dinâmica semelhante a League of
+                  Legends: partidas 5v5 em que cada equipe deve destruir o Ancestral do outro time, que está na
+                  respectiva base.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/img-elden-ring.webp" class="card-img-top" alt="Imagem: Jogo Elden Ring.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Elden Ring</h5>
+                <p class="card-text truncar-3l">
+                  Assim como Lost Ark, Elden Ring é outro jogo que foi lançado em 2022. Mas a diferença é que saiu para
+                  o mundo inteiro de uma vez. Game de mundo aberto e no estilo soulslike – gênero tendência nos últimos
+                  anos -, você é livre para explorar o mapa e realizar missões dos personagens não-jogáveis.
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/jogo1.PNG" class="card-img-top" alt="Imagem: Jogo 01.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Jogo 01</h5>
+                <p class="card-text truncar-3l">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ...
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-md-4 col-lg-3 col-xl-2">
+            <div class="card text-center bg-light">
+              <a href="#" class="position-absolute end-0 p-2 text-danger">
+                <i class="bi-suit-heart" style="font-size: 24px; line-height: 24px;"></i>
+              </a>
+              <a href="#">
+                <img src="img/produtos/jogo2.PNG" class="card-img-top" alt="Imagem: Jogo 02.">
+              </a>
+              <div class="card-header">
+                R$ 195,50
+              </div>
+              <div class="card-body">
+                <h5 class="card-title">Jogo 02</h5>
+                <p class="card-text truncar-3l">
+                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ...
+                </p>
+              </div>
+              <div class="card-footer">
+                <a href="#" class="btn btn-danger mt-2 d-block">
+                  Adicionar ao Carrinho
+                </a>
+                <small class="text-success">58 und em estoque</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <hr class="mt-3">
+
+      </section>
+    </main>
+
+    <div class="rodape container-fluid mt-2">
+      <footer class="border-top text-muted bg-light">
+        <div class="container">
+          <div class="row py-3">
+            <div class="col-12 col-md-4 text-center">
+              Games Mania Online Ltda<br>
+              CPNJ 99.999.999/0001-99<br>
+              Shopping dos Jogos Digitais, Torre Virtual, Sala 999<br>
+              SJD Quadra 9 Bloco V, Asa Sul<br>
+              Brasília - DF, CEP 70999-999
+            </div>
+            <div class="col-12 col-md-4 text-center">
+              <a href="/privacidade.html" class="text-decoration-none text-dark">
+                Política de Privacidade
+              </a><br>
+              <a href="/termos.html" class="text-decoration-none text-dark">
+                Termos de Uso
+              </a><br>
+              <a href="/quemsomos.html" class="text-decoration-none text-dark">
+                Quem Somos
+              </a><br>
+              <a href="/trocas.html" class="text-decoration-none text-dark">
+                Trocas e Devoluções
+              </a>
+            </div>
+            <div class="col-12 col-md-4 text-center">
+              <a href="/contato.html" class="text-decoration-none text-dark">
+                Contato pelo Site
+              </a><br>
+              E-mail: <a href="mailto:email@dominio.com" class="text-decoration-none text-dark">
+                email@dominio.com
+              </a><br>
+              Telefone: <a href="phone:28999990000" class="text-decoration-none text-dark">
+                (28) 99999-0000
+              </a>
+            </div>
+          </div>
+        </div>
+        <p>&copy; 2025 JMS Digital. Todos os direitos reservados.</p>
+      </footer>
+    </div>
+  </div>
+
+  <button id="voltar-topo" type="button" class="btn btn-outline-secondary text--warning" onclick="topo()">
+    &uarr; Voltar ao topo
+  </button>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous">
+    </script>
+
+  <script src="js/script.js"></script>
+
+</body>
+
+</html>
